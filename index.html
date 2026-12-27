@@ -5,13 +5,14 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Карточка персонажа</title>
         <link rel="stylesheet" href="css/style.css" />
+        <script src="script.js" defer></script>
     </head>
     <body>
         <main class="card warrior" id="character-card">
             <h1 id="character-name">Громила</h1>
 
-            <button type="button" class="tab" id="stats-tab">Характеристика</button>
-            <button type="button" class="tab" id="inventory-tab">Инвентарь</button>
+            <button type="button" id="stats-tab">Характеристика</button>
+            <button type="button" id="inventory-tab">Инвентарь</button>
 
             <div id="stats">
                 <p>Сила: 15</p>
@@ -43,7 +44,7 @@
 
         <div class="overlay hidden" id="modal">
             <div class="modal">
-                <p id="quest-text">🔔 Новый квест: Победи дракона!</p>
+                <p>🔔 Новый квест: Победи дракона!</p>
                 <button type="button" id="close-quest">ОК</button>
             </div>
         </div>
